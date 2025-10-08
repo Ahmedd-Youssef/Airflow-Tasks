@@ -1,0 +1,56 @@
+[2025-10-03T23:56:34.442+0000] {processor.py:161} INFO - Started process (PID=32) to work on /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:56:34.443+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/__pycache__/dag1.py for tasks to queue
+[2025-10-03T23:56:34.444+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:56:34.444+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:56:34.488+0000] {processor.py:840} INFO - DAG(s) 'dag1' retrieved from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:56:34.648+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:56:34.647+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-03T23:56:34.671+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:56:34.671+0000] {dag.py:3954} INFO - Setting next_dagrun for dag1 to 2025-10-03 23:55:00+00:00, run_after=2025-10-03 23:56:00+00:00
+[2025-10-03T23:56:34.700+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/__pycache__/dag1.py took 0.268 seconds
+[2025-10-03T23:56:53.055+0000] {processor.py:161} INFO - Started process (PID=32) to work on /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:56:53.056+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/__pycache__/dag1.py for tasks to queue
+[2025-10-03T23:56:53.058+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:56:53.058+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:56:53.108+0000] {processor.py:840} INFO - DAG(s) 'dag1' retrieved from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:56:53.164+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:56:53.164+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-03T23:56:53.208+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:56:53.207+0000] {dag.py:3954} INFO - Setting next_dagrun for dag1 to 2025-10-03 23:56:00+00:00, run_after=2025-10-03 23:57:00+00:00
+[2025-10-03T23:56:53.240+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/__pycache__/dag1.py took 0.193 seconds
+[2025-10-03T23:57:23.470+0000] {processor.py:161} INFO - Started process (PID=89) to work on /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:57:23.471+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/__pycache__/dag1.py for tasks to queue
+[2025-10-03T23:57:23.472+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:57:23.472+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:57:23.507+0000] {processor.py:840} INFO - DAG(s) 'dag1' retrieved from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:57:23.646+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:57:23.645+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-03T23:57:23.671+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:57:23.671+0000] {dag.py:3954} INFO - Setting next_dagrun for dag1 to 2025-10-03 23:57:00+00:00, run_after=2025-10-03 23:58:00+00:00
+[2025-10-03T23:57:23.704+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/__pycache__/dag1.py took 0.244 seconds
+[2025-10-03T23:57:53.888+0000] {processor.py:161} INFO - Started process (PID=142) to work on /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:57:53.889+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/__pycache__/dag1.py for tasks to queue
+[2025-10-03T23:57:53.891+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:57:53.890+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:57:53.927+0000] {processor.py:840} INFO - DAG(s) 'dag1' retrieved from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:57:53.951+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:57:53.950+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-03T23:57:53.975+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:57:53.975+0000] {dag.py:3954} INFO - Setting next_dagrun for dag1 to 2025-10-03 23:57:00+00:00, run_after=2025-10-03 23:58:00+00:00
+[2025-10-03T23:57:54.006+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/__pycache__/dag1.py took 0.127 seconds
+[2025-10-03T23:58:24.518+0000] {processor.py:161} INFO - Started process (PID=195) to work on /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:58:24.519+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/__pycache__/dag1.py for tasks to queue
+[2025-10-03T23:58:24.520+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:58:24.519+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:58:24.547+0000] {processor.py:840} INFO - DAG(s) 'dag1' retrieved from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:58:24.571+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:58:24.570+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-03T23:58:24.594+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:58:24.593+0000] {dag.py:3954} INFO - Setting next_dagrun for dag1 to 2025-10-03 23:58:00+00:00, run_after=2025-10-03 23:59:00+00:00
+[2025-10-03T23:58:24.617+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/__pycache__/dag1.py took 0.107 seconds
+[2025-10-03T23:58:55.037+0000] {processor.py:161} INFO - Started process (PID=248) to work on /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:58:55.038+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/__pycache__/dag1.py for tasks to queue
+[2025-10-03T23:58:55.039+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:58:55.039+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:58:55.070+0000] {processor.py:840} INFO - DAG(s) 'dag1' retrieved from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:58:55.105+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:58:55.105+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-03T23:58:55.139+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:58:55.139+0000] {dag.py:3954} INFO - Setting next_dagrun for dag1 to 2025-10-03 23:58:00+00:00, run_after=2025-10-03 23:59:00+00:00
+[2025-10-03T23:58:55.184+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/__pycache__/dag1.py took 0.154 seconds
+[2025-10-03T23:59:25.566+0000] {processor.py:161} INFO - Started process (PID=301) to work on /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:59:25.567+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/__pycache__/dag1.py for tasks to queue
+[2025-10-03T23:59:25.569+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:59:25.568+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:59:25.591+0000] {processor.py:840} INFO - DAG(s) 'dag1' retrieved from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:59:25.615+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:59:25.615+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-03T23:59:25.639+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:59:25.638+0000] {dag.py:3954} INFO - Setting next_dagrun for dag1 to 2025-10-03 23:59:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T23:59:25.665+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/__pycache__/dag1.py took 0.107 seconds
+[2025-10-03T23:59:56.091+0000] {processor.py:161} INFO - Started process (PID=354) to work on /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:59:56.092+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/__pycache__/dag1.py for tasks to queue
+[2025-10-03T23:59:56.093+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:59:56.093+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:59:56.117+0000] {processor.py:840} INFO - DAG(s) 'dag1' retrieved from /opt/airflow/dags/__pycache__/dag1.py
+[2025-10-03T23:59:56.139+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:59:56.139+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-03T23:59:56.166+0000] {logging_mixin.py:188} INFO - [2025-10-03T23:59:56.165+0000] {dag.py:3954} INFO - Setting next_dagrun for dag1 to 2025-10-03 23:59:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T23:59:56.199+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/__pycache__/dag1.py took 0.115 seconds

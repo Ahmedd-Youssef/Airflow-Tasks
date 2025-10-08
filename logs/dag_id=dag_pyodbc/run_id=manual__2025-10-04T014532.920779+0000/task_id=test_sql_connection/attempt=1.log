@@ -1,0 +1,44 @@
+[2025-10-04T01:45:52.151+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-04T01:45:52.215+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_pyodbc.test_sql_connection manual__2025-10-04T01:45:32.920779+00:00 [queued]>
+[2025-10-04T01:45:52.239+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_pyodbc.test_sql_connection manual__2025-10-04T01:45:32.920779+00:00 [queued]>
+[2025-10-04T01:45:52.241+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-10-04T01:45:52.276+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): test_sql_connection> on 2025-10-04 01:45:32.920779+00:00
+[2025-10-04T01:45:52.294+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=60) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-10-04T01:45:52.298+0000] {standard_task_runner.py:63} INFO - Started process 63 to run task
+[2025-10-04T01:45:52.303+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dag_pyodbc', 'test_sql_connection', 'manual__2025-10-04T01:45:32.920779+00:00', '--job-id', '177', '--raw', '--subdir', 'DAGS_FOLDER/__pycache__/dag4.py', '--cfg-path', '/tmp/tmpr8n3dg2i']
+[2025-10-04T01:45:52.310+0000] {standard_task_runner.py:91} INFO - Job 177: Subtask test_sql_connection
+[2025-10-04T01:45:52.333+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/settings.py:195: DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+  SQL_ALCHEMY_CONN = conf.get("database", "SQL_ALCHEMY_CONN")
+
+[2025-10-04T01:45:52.397+0000] {task_command.py:426} INFO - Running <TaskInstance: dag_pyodbc.test_sql_connection manual__2025-10-04T01:45:32.920779+00:00 [running]> on host b3a9e207b032
+[2025-10-04T01:45:52.507+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='ahmed' AIRFLOW_CTX_DAG_ID='dag_pyodbc' AIRFLOW_CTX_TASK_ID='test_sql_connection' AIRFLOW_CTX_EXECUTION_DATE='2025-10-04T01:45:32.920779+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-04T01:45:32.920779+00:00'
+[2025-10-04T01:45:52.510+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-04T01:45:52.517+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-04T01:45:52.518+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/__pycache__/dag4.py", line 7, in test_pyodbc_connection
+    conn = pyodbc.connect(
+           ^^^^^^^^^^^^^^^
+pyodbc.Error: ('01000', "[01000] [unixODBC][Driver Manager]Can't open lib 'ODBC Driver 17 for SQL Server' : file not found (0) (SQLDriverConnect)")
+[2025-10-04T01:45:52.537+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=dag_pyodbc, task_id=test_sql_connection, run_id=manual__2025-10-04T01:45:32.920779+00:00, execution_date=20251004T014532, start_date=20251004T014552, end_date=20251004T014552
+[2025-10-04T01:45:52.553+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 177 for task test_sql_connection (('01000', "[01000] [unixODBC][Driver Manager]Can't open lib 'ODBC Driver 17 for SQL Server' : file not found (0) (SQLDriverConnect)"); 63)
+[2025-10-04T01:45:52.599+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-10-04T01:45:52.620+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-04T01:45:52.623+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

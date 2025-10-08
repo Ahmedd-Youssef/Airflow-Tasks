@@ -1,0 +1,46 @@
+[2025-10-04T01:41:10.435+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-04T01:41:10.465+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag4.test_sql_connection manual__2025-10-04T01:41:07.594243+00:00 [queued]>
+[2025-10-04T01:41:10.480+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag4.test_sql_connection manual__2025-10-04T01:41:07.594243+00:00 [queued]>
+[2025-10-04T01:41:10.481+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-10-04T01:41:10.497+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): test_sql_connection> on 2025-10-04 01:41:07.594243+00:00
+[2025-10-04T01:41:10.508+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=48) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-10-04T01:41:10.510+0000] {standard_task_runner.py:63} INFO - Started process 50 to run task
+[2025-10-04T01:41:10.510+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dag4', 'test_sql_connection', 'manual__2025-10-04T01:41:07.594243+00:00', '--job-id', '172', '--raw', '--subdir', 'DAGS_FOLDER/__pycache__/dag4.py', '--cfg-path', '/tmp/tmp4twz4vlf']
+[2025-10-04T01:41:10.514+0000] {standard_task_runner.py:91} INFO - Job 172: Subtask test_sql_connection
+[2025-10-04T01:41:10.535+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/settings.py:195: DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+  SQL_ALCHEMY_CONN = conf.get("database", "SQL_ALCHEMY_CONN")
+
+[2025-10-04T01:41:10.602+0000] {task_command.py:426} INFO - Running <TaskInstance: dag4.test_sql_connection manual__2025-10-04T01:41:07.594243+00:00 [running]> on host b3a9e207b032
+[2025-10-04T01:41:10.864+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='ahmed' AIRFLOW_CTX_DAG_ID='dag4' AIRFLOW_CTX_TASK_ID='test_sql_connection' AIRFLOW_CTX_EXECUTION_DATE='2025-10-04T01:41:07.594243+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-04T01:41:07.594243+00:00'
+[2025-10-04T01:41:10.869+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-04T01:41:10.887+0000] {logging_mixin.py:188} INFO - ❌ Connection failed: connect() got an unexpected keyword argument 'trusted'
+[2025-10-04T01:41:10.888+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-04T01:41:10.889+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/__pycache__/dag4.py", line 8, in test_connection
+    conn = pymssql.connect(
+           ^^^^^^^^^^^^^^^^
+  File "src/pymssql/_pymssql.pyx", line 586, in pymssql._pymssql.connect
+TypeError: connect() got an unexpected keyword argument 'trusted'
+[2025-10-04T01:41:10.918+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=dag4, task_id=test_sql_connection, run_id=manual__2025-10-04T01:41:07.594243+00:00, execution_date=20251004T014107, start_date=20251004T014110, end_date=20251004T014110
+[2025-10-04T01:41:10.995+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 172 for task test_sql_connection (connect() got an unexpected keyword argument 'trusted'; 50)
+[2025-10-04T01:41:11.047+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-10-04T01:41:11.104+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-04T01:41:11.128+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

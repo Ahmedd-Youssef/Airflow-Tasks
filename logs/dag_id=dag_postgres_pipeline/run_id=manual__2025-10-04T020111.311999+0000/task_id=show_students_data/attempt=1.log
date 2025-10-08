@@ -1,0 +1,30 @@
+[2025-10-04T02:02:54.781+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-04T02:02:54.917+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_postgres_pipeline.show_students_data manual__2025-10-04T02:01:11.311999+00:00 [queued]>
+[2025-10-04T02:02:54.986+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_postgres_pipeline.show_students_data manual__2025-10-04T02:01:11.311999+00:00 [queued]>
+[2025-10-04T02:02:54.998+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-10-04T02:02:55.085+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): show_students_data> on 2025-10-04 02:01:11.311999+00:00
+[2025-10-04T02:02:55.134+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=91) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-10-04T02:02:55.148+0000] {standard_task_runner.py:63} INFO - Started process 93 to run task
+[2025-10-04T02:02:55.146+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dag_postgres_pipeline', 'show_students_data', 'manual__2025-10-04T02:01:11.311999+00:00', '--job-id', '227', '--raw', '--subdir', 'DAGS_FOLDER/__pycache__/dag4.py', '--cfg-path', '/tmp/tmpoyl8pmfz']
+[2025-10-04T02:02:55.155+0000] {standard_task_runner.py:91} INFO - Job 227: Subtask show_students_data
+[2025-10-04T02:02:55.195+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/settings.py:195: DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+  SQL_ALCHEMY_CONN = conf.get("database", "SQL_ALCHEMY_CONN")
+
+[2025-10-04T02:02:55.323+0000] {task_command.py:426} INFO - Running <TaskInstance: dag_postgres_pipeline.show_students_data manual__2025-10-04T02:01:11.311999+00:00 [running]> on host b3a9e207b032
+[2025-10-04T02:02:55.581+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='ahmed' AIRFLOW_CTX_DAG_ID='dag_postgres_pipeline' AIRFLOW_CTX_TASK_ID='show_students_data' AIRFLOW_CTX_EXECUTION_DATE='2025-10-04T02:01:11.311999+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-04T02:01:11.311999+00:00'
+[2025-10-04T02:02:55.589+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-04T02:02:55.614+0000] {logging_mixin.py:188} INFO - 📊 Students table content:
+[2025-10-04T02:02:55.660+0000] {logging_mixin.py:188} INFO - (1, 'Ahmed', 95)
+[2025-10-04T02:02:55.696+0000] {logging_mixin.py:188} INFO - (2, 'Sara', 88)
+[2025-10-04T02:02:55.711+0000] {logging_mixin.py:188} INFO - (3, 'Youssef', 76)
+[2025-10-04T02:02:55.728+0000] {logging_mixin.py:188} INFO - (4, 'Ahmed', 95)
+[2025-10-04T02:02:55.754+0000] {logging_mixin.py:188} INFO - (5, 'Sara', 88)
+[2025-10-04T02:02:55.761+0000] {logging_mixin.py:188} INFO - (6, 'Youssef', 76)
+[2025-10-04T02:02:55.780+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-10-04T02:02:55.787+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-04T02:02:55.820+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=dag_postgres_pipeline, task_id=show_students_data, run_id=manual__2025-10-04T02:01:11.311999+00:00, execution_date=20251004T020111, start_date=20251004T020254, end_date=20251004T020255
+[2025-10-04T02:02:55.885+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-10-04T02:02:55.910+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-04T02:02:55.913+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

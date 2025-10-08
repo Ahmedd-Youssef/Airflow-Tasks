@@ -1,0 +1,43 @@
+[2025-09-29T17:51:10.236+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-29T17:51:10.346+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag3.task_sqlite scheduled__2025-09-29T17:50:00+00:00 [queued]>
+[2025-09-29T17:51:10.409+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag3.task_sqlite scheduled__2025-09-29T17:50:00+00:00 [queued]>
+[2025-09-29T17:51:10.410+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-29T17:51:10.483+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): task_sqlite> on 2025-09-29 17:50:00+00:00
+[2025-09-29T17:51:10.532+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=361) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-09-29T17:51:10.536+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dag3', 'task_sqlite', 'scheduled__2025-09-29T17:50:00+00:00', '--job-id', '79', '--raw', '--subdir', 'DAGS_FOLDER/dag3.py', '--cfg-path', '/tmp/tmppzduuz3l']
+[2025-09-29T17:51:10.554+0000] {standard_task_runner.py:63} INFO - Started process 363 to run task
+[2025-09-29T17:51:10.561+0000] {standard_task_runner.py:91} INFO - Job 79: Subtask task_sqlite
+[2025-09-29T17:51:10.623+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/settings.py:195: DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+  SQL_ALCHEMY_CONN = conf.get("database", "SQL_ALCHEMY_CONN")
+
+[2025-09-29T17:51:10.827+0000] {task_command.py:426} INFO - Running <TaskInstance: dag3.task_sqlite scheduled__2025-09-29T17:50:00+00:00 [running]> on host 8d4212cb369c
+[2025-09-29T17:51:11.387+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='dag3' AIRFLOW_CTX_TASK_ID='task_sqlite' AIRFLOW_CTX_EXECUTION_DATE='2025-09-29T17:50:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-29T17:50:00+00:00'
+[2025-09-29T17:51:11.421+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-29T17:51:11.559+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-29T17:51:11.561+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/dag3.py", line 16, in show_student
+    file.write(row)
+TypeError: write() argument must be str, not tuple
+[2025-09-29T17:51:11.662+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=dag3, task_id=task_sqlite, run_id=scheduled__2025-09-29T17:50:00+00:00, execution_date=20250929T175000, start_date=20250929T175110, end_date=20250929T175111
+[2025-09-29T17:51:11.739+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 79 for task task_sqlite (write() argument must be str, not tuple; 363)
+[2025-09-29T17:51:11.833+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-09-29T17:51:11.903+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-29T17:51:11.917+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

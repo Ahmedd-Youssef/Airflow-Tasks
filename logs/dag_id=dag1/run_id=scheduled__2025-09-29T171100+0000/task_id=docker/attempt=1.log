@@ -1,0 +1,42 @@
+[2025-09-29T17:12:18.339+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-29T17:12:18.419+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag1.docker scheduled__2025-09-29T17:11:00+00:00 [queued]>
+[2025-09-29T17:12:18.454+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag1.docker scheduled__2025-09-29T17:11:00+00:00 [queued]>
+[2025-09-29T17:12:18.455+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-29T17:12:18.515+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): docker> on 2025-09-29 17:11:00+00:00
+[2025-09-29T17:12:18.549+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=182) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-09-29T17:12:18.559+0000] {standard_task_runner.py:63} INFO - Started process 184 to run task
+[2025-09-29T17:12:18.550+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dag1', 'docker', 'scheduled__2025-09-29T17:11:00+00:00', '--job-id', '27', '--raw', '--subdir', 'DAGS_FOLDER/dag1.py', '--cfg-path', '/tmp/tmpp0uzpbda']
+[2025-09-29T17:12:18.566+0000] {standard_task_runner.py:91} INFO - Job 27: Subtask docker
+[2025-09-29T17:12:18.610+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/settings.py:195: DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+  SQL_ALCHEMY_CONN = conf.get("database", "SQL_ALCHEMY_CONN")
+
+[2025-09-29T17:12:18.755+0000] {task_command.py:426} INFO - Running <TaskInstance: dag1.docker scheduled__2025-09-29T17:11:00+00:00 [running]> on host 8d4212cb369c
+[2025-09-29T17:12:19.325+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='dag1' AIRFLOW_CTX_TASK_ID='docker' AIRFLOW_CTX_EXECUTION_DATE='2025-09-29T17:11:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-29T17:11:00+00:00'
+[2025-09-29T17:12:19.331+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-29T17:12:19.334+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-09-29T17:12:19.338+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'docker ps']
+[2025-09-29T17:12:19.403+0000] {subprocess.py:86} INFO - Output:
+[2025-09-29T17:12:19.481+0000] {subprocess.py:93} INFO - Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
+[2025-09-29T17:12:19.486+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2025-09-29T17:12:19.490+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-29T17:12:19.531+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2025-09-29T17:12:19.552+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=dag1, task_id=docker, run_id=scheduled__2025-09-29T17:11:00+00:00, execution_date=20250929T171100, start_date=20250929T171218, end_date=20250929T171219
+[2025-09-29T17:12:19.619+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 27 for task docker (Bash command failed. The command returned a non-zero exit code 1.; 184)
+[2025-09-29T17:12:19.668+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-09-29T17:12:19.719+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-29T17:12:19.727+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

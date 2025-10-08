@@ -1,0 +1,27 @@
+[2025-10-04T00:06:02.667+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-04T00:06:02.693+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag1.welcome scheduled__2025-10-04T00:05:00+00:00 [queued]>
+[2025-10-04T00:06:02.700+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag1.welcome scheduled__2025-10-04T00:05:00+00:00 [queued]>
+[2025-10-04T00:06:02.701+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-10-04T00:06:02.715+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): welcome> on 2025-10-04 00:05:00+00:00
+[2025-10-04T00:06:02.723+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=383) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-10-04T00:06:02.725+0000] {standard_task_runner.py:63} INFO - Started process 385 to run task
+[2025-10-04T00:06:02.725+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dag1', 'welcome', 'scheduled__2025-10-04T00:05:00+00:00', '--job-id', '96', '--raw', '--subdir', 'DAGS_FOLDER/__pycache__/dag1.py', '--cfg-path', '/tmp/tmpef2beql4']
+[2025-10-04T00:06:02.728+0000] {standard_task_runner.py:91} INFO - Job 96: Subtask welcome
+[2025-10-04T00:06:02.743+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/settings.py:195: DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+  SQL_ALCHEMY_CONN = conf.get("database", "SQL_ALCHEMY_CONN")
+
+[2025-10-04T00:06:02.790+0000] {task_command.py:426} INFO - Running <TaskInstance: dag1.welcome scheduled__2025-10-04T00:05:00+00:00 [running]> on host b3a9e207b032
+[2025-10-04T00:06:02.888+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='dag1' AIRFLOW_CTX_TASK_ID='welcome' AIRFLOW_CTX_EXECUTION_DATE='2025-10-04T00:05:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-04T00:05:00+00:00'
+[2025-10-04T00:06:02.890+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-04T00:06:02.891+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-10-04T00:06:02.893+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'echo "Welcome to Airflow"']
+[2025-10-04T00:06:02.905+0000] {subprocess.py:86} INFO - Output:
+[2025-10-04T00:06:02.907+0000] {subprocess.py:93} INFO - Welcome to Airflow
+[2025-10-04T00:06:02.908+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-10-04T00:06:02.909+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-04T00:06:02.937+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=dag1, task_id=welcome, run_id=scheduled__2025-10-04T00:05:00+00:00, execution_date=20251004T000500, start_date=20251004T000602, end_date=20251004T000602
+[2025-10-04T00:06:02.979+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-10-04T00:06:03.006+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-04T00:06:03.010+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

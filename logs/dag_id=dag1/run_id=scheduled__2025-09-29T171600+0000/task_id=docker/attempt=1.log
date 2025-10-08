@@ -1,0 +1,30 @@
+[2025-09-29T17:17:18.842+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-29T17:17:18.962+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag1.docker scheduled__2025-09-29T17:16:00+00:00 [queued]>
+[2025-09-29T17:17:19.112+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag1.docker scheduled__2025-09-29T17:16:00+00:00 [queued]>
+[2025-09-29T17:17:19.143+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-29T17:17:19.231+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): docker> on 2025-09-29 17:16:00+00:00
+[2025-09-29T17:17:19.334+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=245) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-09-29T17:17:19.329+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dag1', 'docker', 'scheduled__2025-09-29T17:16:00+00:00', '--job-id', '41', '--raw', '--subdir', 'DAGS_FOLDER/dag1.py', '--cfg-path', '/tmp/tmpwf60__50']
+[2025-09-29T17:17:19.368+0000] {standard_task_runner.py:63} INFO - Started process 247 to run task
+[2025-09-29T17:17:19.386+0000] {standard_task_runner.py:91} INFO - Job 41: Subtask docker
+[2025-09-29T17:17:19.539+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/settings.py:195: DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+  SQL_ALCHEMY_CONN = conf.get("database", "SQL_ALCHEMY_CONN")
+
+[2025-09-29T17:17:20.039+0000] {task_command.py:426} INFO - Running <TaskInstance: dag1.docker scheduled__2025-09-29T17:16:00+00:00 [running]> on host 8d4212cb369c
+[2025-09-29T17:17:20.725+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='dag1' AIRFLOW_CTX_TASK_ID='docker' AIRFLOW_CTX_EXECUTION_DATE='2025-09-29T17:16:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-29T17:16:00+00:00'
+[2025-09-29T17:17:20.730+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-29T17:17:20.740+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-09-29T17:17:20.743+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'ls -l /tmp']
+[2025-09-29T17:17:20.797+0000] {subprocess.py:86} INFO - Output:
+[2025-09-29T17:17:20.816+0000] {subprocess.py:93} INFO - total 12
+[2025-09-29T17:17:20.840+0000] {subprocess.py:93} INFO - drwx------ 2 root root 4096 Sep 29 17:17 ***tmpn_y8dlwi
+[2025-09-29T17:17:20.843+0000] {subprocess.py:93} INFO - drwx------ 2 root root 4096 Sep 29 16:40 pymp-4arsfctp
+[2025-09-29T17:17:20.846+0000] {subprocess.py:93} INFO - drwx------ 2 root root 4096 Sep 29 16:07 pymp-j3v_mwyy
+[2025-09-29T17:17:20.851+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-09-29T17:17:20.862+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-29T17:17:20.950+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=dag1, task_id=docker, run_id=scheduled__2025-09-29T17:16:00+00:00, execution_date=20250929T171600, start_date=20250929T171719, end_date=20250929T171720
+[2025-09-29T17:17:21.396+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-09-29T17:17:21.470+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-29T17:17:21.528+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
