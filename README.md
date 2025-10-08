@@ -1,16 +1,6 @@
 # Airflow-Tasks
 This repo contains different tasks using Airflow
 
-## 📋 DAG Index
-
-| DAG | Description |
-|-----|-------------|
-| [DAG 1](#dag-1) | Welcome message using BashOperator |
-| [DAG 2](#dag-2) | Sequential Bash tasks with dependencies |
-| [DAG 3](#dag-3) | PythonOperator with custom Python function |
-| [DAG 4](#dag-4) | PostgreSQL pipeline with PythonOperator |
-
-
 ---
 
 # DAGs Overview
