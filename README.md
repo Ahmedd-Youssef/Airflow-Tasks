@@ -86,4 +86,4 @@ This DAG builds a PostgreSQL pipeline using PythonOperator to create a table, in
 ---
 
 ## All DAGs
-## ![DAGs](./images/AllDags.png)
+![DAGs](./images/AllDags.png)
